@@ -15,7 +15,26 @@ I have tested these designs using hyper PET-G printed on a low-cost Creality K1S
 
 ## Assembly
 The clock body is printed as 2 equal parts that are designed to be pressed together forming a compact enclosure.
-The two assembles parts can then be solidly attached using two (270mm long) M3 threads and M3 nuts.
+The case, InfoClockCPUHolder, for the ESP32-C3 (SuperMini) micro controller allows to insert the microcontroller sideways with the DuPont cables sticking-out of one side and the USB-C connector on top. This InfoClockCPUHolder can then be inserted in one of the clock body parts facing backwards such that the USB-C is visible trough one of the holes in the rear of the clock body.
+
+### Procedure
+1. Solder the 2 rows of 8 male pins on the bottom (no components) of the ESP32 C3
+2. One one of the two, 4 module displays, see details section, unsolder the (bent) 5 pin male connector pointing outward and after cleaning solder the original or a similar 5 pin male connector to bottom of the circuit at the original location and with the pins bent inwards.
+
+***Image of the original Display Module***
+<img width="864" height="518" alt="DisplayModule" src="https://github.com/user-attachments/assets/170cacfa-fb9d-4696-a6fc-bf6d89ba757d" />
+3. On the second 4 module display bend the five connector pins such that they can be soldered in the free holes of the number one display
+4. Connect the supplied 20cm female-female DuPont wire flat-cable to the display module header and attach the cable to the rear of the display circuit with a tye-wrap.
+
+***Image of the Display Module with the re-positioned 5 pin header and the DuPont cable in place and secured***
+<img width="2048" height="1537" alt="DisplayModule2" src="https://github.com/user-attachments/assets/a6ed9bb1-8c3e-4b12-b01b-bbf437275690" />
+5. Feed the display flat-cable through the 2nd or 3rd hole of the clock body and slide the display circuit-board in the front profile of the clock-body. Optionally insert the optical filter, see below, in the 3mm wide profile at the very front of the clock-body.
+6. Guide the free side of the display DuPont cable to reach the outside through the rear tunnel of the clock body and connect the female DuPont connectors to the ESP32 C3 according to table 1 below. 
+7. Slide the ESP32 C3 module in the InfoClockCPUHolder with its USB-C plug facing upward. Take care to guide the DuPont pins and cables while pushing the ESP32 C3 module in.
+8. Now carefully push the InfoClockCPUHolder into the rear tunnel with the USB-C plug facing backward until it is visible through one of the rear panel holes.
+9. Now slide the other clock body part over the other side of the display (and optional optical filter) and press both clock body together and solidly attach them using two (270mm long) M3 threads and M3 nuts.
+
+## Optional Optical Filter
 The main clock body was also designed to optionally support the use of a 3mm plexiglass optical display filter to enhance the display contrast. The 3mm thick filter dimensions should measure 34 x 266mm for a good fit.
 You should select a type of plexiglass with a fairly high optical transmission factor with a color that matches that of the display modules used.
 
