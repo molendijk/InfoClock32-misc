@@ -29,8 +29,20 @@ The case, InfoClockCPUHolder, for the ESP32-C3 (SuperMini) micro controller allo
 ***Image of the Display Module with the re-positioned 5 pin header and the DuPont cable in place and secured***
 <img width="2048" height="1537" alt="DisplayModule2" src="https://github.com/user-attachments/assets/a6ed9bb1-8c3e-4b12-b01b-bbf437275690" />
 5. Feed the display flat-cable through the 2nd or 3rd hole of the clock body and slide the display circuit-board in the front profile of the clock-body. Optionally insert the optical filter, see below, in the 3mm wide profile at the very front of the clock-body.
+
+***Image of the display being inserted in the clock body***
+<img width="2048" height="1537" alt="DisplayInsertion" src="https://github.com/user-attachments/assets/1e802f91-e254-48bf-b8d5-305fb4e3f7c7" />
+
 6. Guide the free side of the display DuPont cable to reach the outside through the rear tunnel of the clock body and connect the female DuPont connectors to the ESP32 C3 according to table 1 below. 
+
+***Image of the ESP32 C3 with the  Dupond wires connected to it***
+<img width="1537" height="2048" alt="ESP32C3" src="https://github.com/user-attachments/assets/2d204512-00fe-4f1a-8e3a-21ff804a995b" />
+
 7. Slide the ESP32 C3 module in the InfoClockCPUHolder with its USB-C plug facing upward. Take care to guide the DuPont pins and cables while pushing the ESP32 C3 module in.
+
+***Image of the ESP32 C3 Insertion in the InfoClockCPUHolder***
+<img width="2048" height="1537" alt="CPUHolder" src="https://github.com/user-attachments/assets/3135dd2a-2ec0-4132-968a-70c850c3cf50" />
+
 8. Now carefully push the InfoClockCPUHolder into the rear tunnel with the USB-C plug facing backward until it is visible through one of the rear panel holes.
 9. Now slide the other clock body part over the other side of the display (and optional optical filter) and press both clock body together and solidly attach them using two (270mm long) M3 threads and M3 nuts.
 
